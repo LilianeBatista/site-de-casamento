@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Urbanist";
+  src: url("./src/fontes/Urbanist-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Adelia";
+  src: url("./src/fontes/adelia.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Movie-Letters";
+  src: url("./src/fontes/MovLette.ttf") format("opentype");
+}
+
+
+body {
+  background-color: #e2ded3;
+}
+
+.topo {
+  position: relative;
+  text-align: center;
+}
+
+h1 {
+  position: absolute; /* coloca o texto em cima da imagem */
+  top: 45%; /* move o texto 50% para baixo */
+  left: 50%; /* move o texto 50% para a direita */
+  transform: translate(-50%, -50%); /*centraliza de verdade */
+  color: #e2ded3; /* cor do texto */
+  font-size: 80px;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: "Adelia", cursive;
+  font-weight: normal;
+  
+}
+
+img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  object-position: top;
+  
+}
+
+p {
+  font-family: Urbanist, sans-serif;
+  position: absolute; /* coloca o texto em cima da imagem */
+  top: 60%; /* move o texto 50% para baixo */
+  left: 50%; /* move o texto 50% para a direita */
+  transform: translate(-50%, -50%); /*centraliza de verdade */
+  color: #e2ded3; /* cor do texto */
+  font-size: 40px;
+  padding: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  font-family: Urbanist, sans-serif;
+  font-size: 17px;
+  font-weight: 650;
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: none;
+  z-index: 2;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e2ded3;
+  font-size: 15px;
+  font-weight: inherit;
+  white-space: nowrap;
+}
