@@ -15,13 +15,15 @@
 }
 
 @font-face {
-  font-family: "Movie-Letters";
-  src: url("./src/fontes/MovLette.ttf") format("opentype");
+  font-family: "Safira-March";
+  src: url("./src/fontes/Safira\ March\ Personal\ Use\ Only.ttf") format("opentype");
 }
 
 
 body {
   background-color: #e2ded3;
+  width: 100%;
+  height: 100%;
 }
 
 .topo {
@@ -29,9 +31,9 @@ body {
   text-align: center;
 }
 
-h1 {
+#nome-noivos {
   position: absolute; /* coloca o texto em cima da imagem */
-  top: 45%; /* move o texto 50% para baixo */
+  top: 40%; /* move o texto 50% para baixo */
   left: 50%; /* move o texto 50% para a direita */
   transform: translate(-50%, -50%); /*centraliza de verdade */
   color: #e2ded3; /* cor do texto */
@@ -51,14 +53,14 @@ img {
   
 }
 
-p {
+.data-evento {
   font-family: Urbanist, sans-serif;
   position: absolute; /* coloca o texto em cima da imagem */
   top: 60%; /* move o texto 50% para baixo */
   left: 50%; /* move o texto 50% para a direita */
   transform: translate(-50%, -50%); /*centraliza de verdade */
   color: #e2ded3; /* cor do texto */
-  font-size: 40px;
+  font-size: 25px;
   padding: 10px;
 }
 
@@ -83,4 +85,36 @@ nav a {
   font-size: 15px;
   font-weight: inherit;
   white-space: nowrap;
+}
+
+h2 {
+  font-family: "Safira-March", cursive;
+  text-align: center;
+  font-size: 40px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+p {
+  font-family: Urbanist, sans-serif;
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.foto-macarrons {
+  width: 70%;
+  height: 400px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0;
+}
+
+.container  {
+  margin: 80px 20px 80px 20px;
+  padding-left: 200px;
+  padding-right: 200px;
 }
